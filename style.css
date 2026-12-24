@@ -16,7 +16,7 @@ body{display:flex;align-items:center;justify-content:center;padding:2rem}
 .btn:active{transform:translateY(1px)}
 .func{background:#f8fafc;color:var(--muted)}
 .op{background:#f1f5f9;font-weight:600}
-.eq{background:var(--accent);color:white;grid-column:3/4}
+.eq{background:var(--accent);color:white;grid-column:1/-1}
 .wide{grid-column:1/3}
 .btn[aria-pressed="true"]{outline:3px solid rgba(11,92,255,0.12)}
 @media (max-width:420px){.calculator{padding:12px}.display{height:56px;font-size:1.25rem}.btn{height:50px}}
